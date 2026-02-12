@@ -76,7 +76,7 @@ export default function CopilotMetricsPage() {
   return (
     <div className="min-h-screen bg-zinc-50 p-8 font-sans dark:bg-black">
       <h1 className="mb-6 text-2xl font-semibold text-zinc-900 dark:text-zinc-50">
-        Copilot Enterprise Usage &mdash; Pull Requests per Day
+        Copilot Enterprise Usage — Pull Requests per Day
       </h1>
 
       {loading && (
